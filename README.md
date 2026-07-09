@@ -97,7 +97,7 @@ DATABASE_URL="file:./dev.db"
 SESSION_SECRET="change-this-secret-in-production"
 ```
 
-SQLite file sẽ nằm trong thư mục `prisma/dev.db`.
+Thay DATABASE_URL theo "postgresql://postgres:[MAT_KHAU]@localhost:5432/student5good?schema=public"
 
 ### 3. Tạo database và seed data
 
